@@ -2325,7 +2325,7 @@
 - [jmportilla/Udemy-notes](https://github.com/jmportilla/Udemy-notes) - My udemy notebooks
 - [zmjones/mvpv](https://github.com/zmjones/mvpv) - multivariate analysis of political violence
 - [zmjones/imc](https://github.com/zmjones/imc) - "Data Mining as Exploratory Data Analysis"
-- [oTree-org/oTree](https://github.com/oTree-org/oTree) - Python framework for multiplayer decision games, behavioral experiments, and surveys
+- [oTree-org/oTree](https://github.com/oTree-org/oTree) - Old version of oTree
 - [kbenoit/ITAUR](https://github.com/kbenoit/ITAUR) - Introduction to Text Analysis Using R
 - [jkeirstead/scholar](https://github.com/jkeirstead/scholar) - Analyse citation data from Google Scholar
 - [flinder/text_analysis_syllabus](https://github.com/flinder/text_analysis_syllabus) - An open community syllabus for quantitative text analysis
