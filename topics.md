@@ -333,7 +333,7 @@
 - [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) - An open-source AI coding agent that lives in your terminal.
 - [browser-use/web-ui](https://github.com/browser-use/web-ui) - 🖥️ Run AI Agent in your browser.
 - [teableio/teable](https://github.com/teableio/teable) - ✨ AI Spreadsheet for Business
-- [fcwu/deskduet](https://github.com/fcwu/deskduet) - A desktop for humans and AI, in harmony. Ubuntu and Debian desktops in the browser, with an agent API and MCP for AI agents.
+- [fcwu/deskduet](https://github.com/fcwu/deskduet) - A desktop for humans and AI, in harmony. Open an Ubuntu or Debian desktop in your browser, with video and sound, and take over any time. Your AI agent works on the same screen through MCP.
 
 ## ai-agents 
 
@@ -1630,7 +1630,7 @@
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) - Build autonomous AI agents in Python.
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
-- [fcwu/deskduet](https://github.com/fcwu/deskduet) - A desktop for humans and AI, in harmony. Ubuntu and Debian desktops in the browser, with an agent API and MCP for AI agents.
+- [fcwu/deskduet](https://github.com/fcwu/deskduet) - A desktop for humans and AI, in harmony. Open an Ubuntu or Debian desktop in your browser, with video and sound, and take over any time. Your AI agent works on the same screen through MCP.
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.
 - [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering) - 🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.
 
