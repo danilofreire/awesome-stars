@@ -2264,7 +2264,6 @@
 - [zonination/perceptions](https://github.com/zonination/perceptions) - Perceptions of Probability and Numbers
 - [mbojan/alluvial](https://github.com/mbojan/alluvial) - Alluvial diagrams for R
 - [nataliabueno/close_races](https://github.com/nataliabueno/close_races) - Creating Data for Close Races RDDs using Brazilian Electoral Data
-- [jrnold/bayesian_notes](https://github.com/jrnold/bayesian_notes) - 
 - [paleolimbot/ggspatial](https://github.com/paleolimbot/ggspatial) - Enhancing spatial visualization in ggplot2
 - [paleolimbot/prettymapr](https://github.com/paleolimbot/prettymapr) - Scale Bar, North Arrow, and Pretty Margins in R
 - [open-review-toolkit/open-review-toolkit](https://github.com/open-review-toolkit/open-review-toolkit) - Open Review Toolkit: Better books, Higher sales, Increased access to knowledge
@@ -2574,7 +2573,7 @@
 - [bambinos/bambi](https://github.com/bambinos/bambi) - BAyesian Model-Building Interface (Bambi) in Python.
 - [meta/prophet](https://github.com/meta/prophet) - Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linear growth.
 - [vikjam/mostly-harmless-replication](https://github.com/vikjam/mostly-harmless-replication) - Replication of tables and figures from "Mostly Harmless Econometrics" in Stata, R, Python and Julia.
-- [geosensing/geo-sampling](https://github.com/geosensing/geo-sampling) - Randomly sample locations on streets
+- [geosensing/geo-sampling](https://github.com/geosensing/geo-sampling) - Draw random samples of street locations in any region from OpenStreetMap, for field surveys
 - [rhiever/Data-Analysis-and-Machine-Learning-Projects](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects) - Repository of teaching materials, code, and data for my data analysis and machine learning projects.
 - [nvbn/thefuck](https://github.com/nvbn/thefuck) - Magnificent app which corrects your previous console command.
 - [onionshare/onionshare](https://github.com/onionshare/onionshare) - Securely and anonymously share files, host websites, and chat with friends using the Tor network
@@ -2970,6 +2969,7 @@
 - [tlverse/sl3](https://github.com/tlverse/sl3) - 💪 🤔 Modern Super Learning with Machine Learning Pipelines
 - [ledell/cvAUC](https://github.com/ledell/cvAUC) - Computationally efficient confidence intervals for cross-validated AUC estimates in R
 - [grf-labs/grf](https://github.com/grf-labs/grf) - Generalized Random Forests
+- [jrnold/bayesian_notes](https://github.com/jrnold/bayesian_notes) - Unfinished bookdown notes on Bayesian statistics and computation, with examples in R and Stan (unmaintained)
 - [briatte/dsr](https://github.com/briatte/dsr) - Introduction to Data Science with R
 - [mlr-org/mlr](https://github.com/mlr-org/mlr) - Machine Learning in R
 
