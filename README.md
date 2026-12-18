@@ -721,7 +721,7 @@
 - [meta/prophet](https://github.com/meta/prophet) - Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linear growth.
 - [maxbbraun/trump2cash](https://github.com/maxbbraun/trump2cash) - A stock trading bot powered by Trump tweets
 - [kieferk/dfply](https://github.com/kieferk/dfply) - dplyr-style piping operations for pandas dataframes
-- [geosensing/geo-sampling](https://github.com/geosensing/geo-sampling) - Randomly sample locations on streets
+- [geosensing/geo-sampling](https://github.com/geosensing/geo-sampling) - Draw random samples of street locations in any region from OpenStreetMap, for field surveys
 - [johnlinp/pdf-to-markdown](https://github.com/johnlinp/pdf-to-markdown) - Convert PDF files into markdown files
 - [rushter/data-science-blogs](https://github.com/rushter/data-science-blogs) - A curated list of data science blogs
 - [bdhingra/tweet2vec](https://github.com/bdhingra/tweet2vec) - Twitter hashtag prediction
@@ -1196,7 +1196,7 @@
 - [eddelbuettel/linl](https://github.com/eddelbuettel/linl) - Linl Is Not Letter -- Markdown-based LaTeX Letter Template
 - [ybayle/awesome-deep-learning-music](https://github.com/ybayle/awesome-deep-learning-music) - List of articles related to deep learning applied to music
 - [Robinlovelace/R-for-Big-Data](https://github.com/Robinlovelace/R-for-Big-Data) - Teaching materials for handling large datasets in R
-- [jrnold/bayesian_notes](https://github.com/jrnold/bayesian_notes) - 
+- [jrnold/bayesian_notes](https://github.com/jrnold/bayesian_notes) - Unfinished bookdown notes on Bayesian statistics and computation, with examples in R and Stan (unmaintained)
 - [jluttine/tikz-bayesnet](https://github.com/jluttine/tikz-bayesnet) - TikZ library for drawing Bayesian networks, graphical models and (directed) factor graphs in LaTeX.
 - [dgrtwo/empirical-bayes-book](https://github.com/dgrtwo/empirical-bayes-book) - Introduction to Empirical Bayes: Examples from Baseball Statistics
 - [eric-pedersen/mixed-effect-gams](https://github.com/eric-pedersen/mixed-effect-gams) - Repo for tutorial/paper on mixed-effect GAMs
